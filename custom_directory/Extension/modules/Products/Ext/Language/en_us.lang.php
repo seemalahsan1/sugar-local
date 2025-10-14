@@ -1,0 +1,6 @@
+<?php
+// WARNING: The contents of this file are auto-generated.
+$mod_strings['LBL_REVENUELINEITEM_NAME_REVENUELINEITEM_ID'] = ' (related Revenue Line Item ID)';
+$mod_strings['LBL_CONTACT_NAME'] = 'Membership Person Name:';
+$mod_strings['LBL_CONTACT'] = 'Membership Person';
+$mod_strings['LBL_CONTACT_ID'] = 'Membership Person ID';

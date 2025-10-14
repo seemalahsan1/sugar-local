@@ -1,0 +1,117 @@
+<!-- BEGIN: main -->
+<div name='mainbody' id='mainbody' style='display:inline'>
+<form name="EditView" enctype="multipart/form-data" id="EditView" method="POST" action="index.php">
+	{sugar_csrf_form_token}
+	<input type="hidden" name="module" value="{MODULE}">
+	<input type="hidden" name="action">
+	<input type="hidden" name="icc_action">
+	<input type="hidden" name="return_module" value="{RETURN_MODULE}">
+	<input type="hidden" name="return_id" value="">
+	<input type="hidden" name="return_action" value="{RETURN_ACTION}">
+
+	<div>
+
+		<table class="edit view">
+			<tr>
+				<td colspan="3">
+					<b>Twitter</b><br/>
+					create a new app: <a href="https://apps.twitter.com/app/new" target="_blank">https://apps.twitter.com/app/new</a>
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">consumer key</td>
+				<td valign="top" width="75%">
+					<input type="text" name="twitter_consumer_key" value="{twitter_consumer_key}" size="100">
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">consumer secret</td>
+				<td valign="top" width="75%">
+					<input type="text" name="twitter_consumer_secret" value="{twitter_consumer_secret}" size="100">
+				</td>
+            </tr>
+			<tr>
+				<td width="25%">oauth token</td>
+				<td valign="top" width="75%">
+					<input type="text" name="twitter_oauth_token" value="{twitter_oauth_token}" size="100">
+				</td>
+            </tr>
+			<tr>
+				<td width="25%">oauth token secret</td>
+				<td valign="top" width="75%">
+					<input type="text" name="twitter_oauth_token_secret" value="{twitter_oauth_token_secret}" size="100">
+				</td>
+            </tr>
+		</table>
+		<br/>
+
+		<table class="edit view">
+			<tr>
+				<td colspan="3"><b>Google Search API</b><br/>
+					create a new Google Search Engine: <a href="https://www.google.com/cse/manage/create" target="_blank">https://www.google.com/cse/manage/create</a>
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">key</td>
+				<td valign="top" width="75%">
+					<input type="text" name="google_key" value="{google_key}" size="100">
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">cx</td>
+				<td valign="top" width="75%">
+					<input type="text" name="google_cx" value="{google_cx}" size="100">
+				</td>
+            </tr>
+		</table>
+		<br/>
+
+		<table class="edit view">
+			<tr>
+				<td colspan="3"><b>Google Maps API</b><br/>
+					&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">key</td>
+				<td valign="top" width="75%">
+					<input type="text" name="googlemaps_key" value="{googlemaps_key}" size="100">
+				</td>
+			</tr>
+		</table>
+		<br/>
+
+		<table class="edit view">
+			<tr>
+				<td colspan="3"><b>Microsoft Bing</b><br/>
+					Signing up for Microsoft Translator on Windows Azure Marketplace: <a href="http://blogs.msdn.com/b/translation/p/gettingstarted1.aspx" target="_blank">http://blogs.msdn.com/b/translation/p/gettingstarted1.aspx</a>
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">Client ID</td>
+				<td valign="top" width="75%">
+					<input type="text" name="bing_client_id" value="{bing_client_id}" size="100">
+				</td>
+			</tr>
+			<tr>
+				<td width="25%">Client Secret key</td>
+				<td valign="top" width="75%">
+					<input type="text" name="bing_client_secret_key" value="{bing_client_secret_key}" size="100">
+				</td>
+            </tr>
+		</table>
+	</div>
+
+	<div class="actionContainer">
+		<input	id="Save" title="{APP.LBL_SAVE_BUTTON_TITLE}" class="button primary" 
+			   onclick="this.form.action.value='smconfig'; this.form.icc_action.value='save'; this.form.submit();"
+			   type="button" name="savebutton" value="{APP.LBL_SAVE_BUTTON_LABEL}" />
+		<input	title="{APP.LBL_CANCEL_BUTTON_TITLE}" class="button"
+			   onclick="this.form.action.value='index'; this.form.module.value='Administration';  this.form.submit();"
+			   type="button" name="cancelbutton" value="{APP.LBL_CANCEL_BUTTON_LABEL}" />
+
+	</div>
+</form>
+</div>
+{JAVASCRIPT}
+<!-- END: main -->

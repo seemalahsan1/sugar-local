@@ -1,0 +1,20 @@
+<?php
+$dictionary["Lead"]["fields"]["oms_registration_c"] = array(
+    'required' => false,
+    'name' => 'oms_registration_c',
+    'vname' => 'LBL_OMS_REGISTRATION',
+    'type' => 'bool',
+    'massupdate' => true,
+    'no_default' => false,
+    'help' => 'Explain how the member sets this up',
+    'importable' => 'true',
+    'duplicate_merge' => 'enabled',
+    'duplicate_merge_dom_value' => '1',
+    'audited' => true,
+    'reportable' => true,
+    'unified_search' => false,
+    'merge_filter' => 'disabled',
+    'pii' => false,
+    'default' => false,
+    'calculated' => false,
+);

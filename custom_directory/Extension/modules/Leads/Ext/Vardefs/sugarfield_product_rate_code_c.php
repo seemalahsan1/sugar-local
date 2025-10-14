@@ -1,0 +1,12 @@
+<?php
+ // created: 2018-05-14 11:05:12
+$dictionary['Lead']['fields']['product_rate_code_c']['labelValue']='Product Rate Code';
+$dictionary['Lead']['fields']['product_rate_code_c']['full_text_search']=array (
+  'enabled' => '0',
+  'boost' => '1',
+  'searchable' => false,
+);
+$dictionary['Lead']['fields']['product_rate_code_c']['enforced']='';
+$dictionary['Lead']['fields']['product_rate_code_c']['dependency']='';
+
+ ?>

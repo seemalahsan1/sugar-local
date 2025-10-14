@@ -1,0 +1,146 @@
+<style>
+.crms-admin-container{
+	margin-top: 0 !important;
+}
+.crms-admin-container textarea{
+	width: 200px;
+	height: 75px;
+}
+.crms-admin-container fieldset{
+	margin-bottom: 10px;
+}
+.crms-admin-tbl{
+	width: 100%;
+}
+.crms-admin-tbl td{
+	vertical-align:top;
+	padding: 5px;
+	border-bottom: 1px solid #D7DBDD;
+}
+.crms-admin-tbl th{
+	padding: 5px;
+	text-align: left;
+}
+.crms-admin-tbl tr:last-child td{
+	border-bottom: 0 !important;
+}
+.crms-bg-grey{
+	background: #E5E7E9;
+	font-weight: bold;
+}
+.crms-admin-submit-buttons{
+	text-align: center;
+}
+.crms-admin-container legend{
+	background: #0678C8;
+	color:white;
+	font-weight: bold;
+	border-top: 2px solid #0678C8;
+    border-right: 2px solid #0678C8;
+    border-left: 2px solid #0678C8;
+    margin-left: -2px;
+}
+.crms-admin-container fieldset{
+	border-bottom: 2px solid #0678C8;
+    border-right: 2px solid #0678C8;
+    border-left: 2px solid #0678C8;
+}
+.crms-admin-container fieldset.module-config legend{
+	background: dimgray;
+	color:white;
+	font-weight: bold;
+	border-top: 2px solid dimgray;
+    border-right: 2px solid dimgray;
+    border-left: 2px solid dimgray;
+    margin-left: -2px;
+}
+.crms-admin-container fieldset.module-config{
+	border-bottom: 2px solid dimgray;
+    border-right: 2px solid dimgray;
+    border-left: 2px solid dimgray;
+}
+.crms-admin-container .crms-chat-config-del-hlink i,
+	.crms-admin-container .crms-chat-config-add-hlink i,
+	#crms-chat-config-enable-module i,
+	#crms-chat-config-disable-module i,
+	#crms-chat-config-precedence-up i,
+	#crms-chat-config-precedence-down i{
+	color:white !important;
+}
+.crms-admin-container .validation-message{
+	color:red !important;
+}
+.crms-admin-container input{
+	margin-bottom: 9px;
+}
+.crms-admin-container .sample-icon{
+	padding-top: 10px;
+}
+</style>
+<div class="container-fluid crms-admin-container">
+	<h3>{{str 'LBL_CRMS_UTILS_ADMIN_SECTION_HEADER'}}</h3>
+	
+	{{#if isLicenceValid}}
+
+	<form name="frm_crms_user_pref" id="frm_crms_user_pref">
+		<div>
+			
+			<fieldset>
+				<legend>{{str 'LBL_CRMS_USER_PREF_SETTING'}}</legend>
+				<table class="crms-admin-tbl">
+					<tr>
+						<td width="10%" class="crms-bg-grey">
+							<label for="cup_action">
+								{{str 'LBL_CRMS_USER_PREF_ACTION'}} 
+							</label>
+						</td>
+						<td width="38%">
+							<select name="cup_action" id="cup_action">
+							{{#each availableActions}}
+								<option value="{{this.value}}">{{this.label}}</option>
+							{{/each}}
+							</select>
+						</td>
+						<td width="4%"></td>
+						<td width="10%">
+						</td>
+						<td width="38%">
+						</td>
+					</tr>
+					<tr>
+						<td colspan="5">
+							<br/>
+							<table id="cup_user_list" class="crms-admin-tbl">
+							<thead>
+								<tr>
+									<th class="crms-bg-grey" style="text-align: center;"><input type="checkbox" value="" id="select-all-users" title="Select All"  style="margin: 0;" /></th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_FNAME'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_LNAME'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_MOBILE'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_EMAIL'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_TITLE'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_DEPT'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_STATUS'}}</th>
+									<th class="crms-bg-grey">{{str 'LBL_CRMS_USER_PREF_IS_ADMIN'}}</th>
+								</tr>
+							</thead>
+							<tbody>
+								{{!-- this will be filled with users --}}
+							</tbody>
+							</table>
+						</td>
+					</tr>
+				</table>
+			</fieldset>
+			<br />
+		</div>
+		<br />
+		<div class="crms-admin-submit-buttons">
+			<button type="button" class="btn btn-primary" id="crms-user-pref-save">{{str 'LBL_CRMS_USER_PREF_SAVE'}}</button>
+			<button type="button" class="btn btn-default" id="crms-user-pref-cancel">{{str 'LBL_CRMS_USER_PREF_CANCEL'}}</button>
+		</div>
+	</form>
+	{{else}}
+	<h4 style="color:red;">{{str 'LBL_CHAT_LICENSE_INVALID'}}</h4>
+	{{/if}}
+</div>

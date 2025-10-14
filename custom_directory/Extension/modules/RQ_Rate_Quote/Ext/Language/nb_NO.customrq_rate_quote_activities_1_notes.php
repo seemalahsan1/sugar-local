@@ -1,0 +1,3 @@
+<?php
+// WARNING: The contents of this file are auto-generated.
+$mod_strings['LBL_RQ_RATE_QUOTE_ACTIVITIES_1_NOTES_FROM_NOTES_TITLE'] = 'Notes';

@@ -1,0 +1,34 @@
+<?php
+// created: 2018-05-03 10:19:06
+$app_list_strings['product_set_list'][''] = '';
+$app_list_strings['product_set_list']['A'] = 'Ancillary';
+$app_list_strings['product_set_list']['P'] = 'Primary Hospital';
+$app_list_strings['product_set_list']['I'] = 'Intermediate Hospital';
+$app_list_strings['product_set_list']['T'] = 'Total Extras';
+$app_list_strings['product_set_list']['E'] = 'Essential Extras';
+$app_list_strings['product_set_list']['M'] = 'Maximum Hospital';
+$app_list_strings['product_set_list']['I5'] = 'Intermediate $500 Excess';
+$app_list_strings['product_set_list']['B'] = 'Basic Extras';
+$app_list_strings['product_set_list']['I1'] = 'Intermediate $1000 Excess';
+$app_list_strings['product_set_list']['M5'] = 'Maximum $500 Excess';
+$app_list_strings['product_set_list']['M1'] = 'Maximum $1000 Excess';
+$app_list_strings['product_set_list']['IG'] = 'Intermediate Gap';
+$app_list_strings['product_set_list']['I5G'] = 'Intermediate $500 Excess Gap';
+$app_list_strings['product_set_list']['I1G'] = 'Intermediate $1000 Excess Gap';
+$app_list_strings['product_set_list']['MG'] = 'Maximum Gap';
+$app_list_strings['product_set_list']['M5G'] = 'Maximum $500 Excess Gap';
+$app_list_strings['product_set_list']['M1G'] = 'Maximum $1000 Excess Gap';
+$app_list_strings['product_set_list']['Y'] = 'Graduate Hospital';
+$app_list_strings['product_set_list']['Y5'] = 'Graduate $500 Excess';
+$app_list_strings['product_set_list']['Y1'] = 'Graduate $1000 Excess';
+$app_list_strings['product_set_list']['YG'] = 'Graduate Gap';
+$app_list_strings['product_set_list']['Y5G'] = 'Graduate $500 Excess Gap';
+$app_list_strings['product_set_list']['Y1G'] = 'Graduate $1000 Excess Gap';
+$app_list_strings['product_set_list']['TC'] = 'Top Cover';
+$app_list_strings['product_set_list']['PC'] = 'Prime Choice';
+$app_list_strings['product_set_list']['PS2'] = 'Prime Choice $250 Excess';
+$app_list_strings['product_set_list']['PS5'] = 'Prime Choice $500 Excess';
+$app_list_strings['product_set_list']['PF5'] = 'Prime Choice $500 Excess';
+$app_list_strings['product_set_list']['PF1'] = 'Prime Choice $1000 Excess';
+$app_list_strings['product_set_list']['SS5'] = 'Smart Starter';
+$app_list_strings['product_set_list']['SC1'] = 'Smart Starter';

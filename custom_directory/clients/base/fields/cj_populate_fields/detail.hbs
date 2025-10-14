@@ -1,0 +1,15 @@
+{{#if value}}
+    <table class='cj-related-fieldset-detail-view table table-striped table-bordered'>
+        <tr>
+            <th style='width: 160px;'>{{str 'LBL_FIELD_NAME' this.module}}</th>
+            <th>{{str 'LBL_FIELD_VALUE' this.module}}</th>
+        </tr>
+
+    {{#each this.value}}
+        <tr>
+            <td style='width: 160px;'>{{str this.label (fieldValue ../this.model "activity_type")}}</td>
+            <td>{{this.displayValue}}</td>
+        </tr>
+    {{/each}}
+    </table>
+{{/if}}

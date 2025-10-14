@@ -1,0 +1,21 @@
+<?php
+
+class UpdateTasksAgentLeadScore 
+{
+    public function updateTasksAgentLeadScoreFunc($bean, $event, $arguments)
+    {
+        $bean->error_module_name = 'Tasks';
+
+        // Check if the error checkbox is checked
+        if ($bean->error && (!isset($bean->fetched_row['error']) || !$bean->fetched_row['error'])) {
+            // If 'error' is checked now and was not checked before, update error_date
+            $bean->error_date = date('Y-m-d H:i:s');
+        }
+        if ($bean->parent_type != 'Leads' || empty($bean->parent_id)) {
+                return;
+    	}
+        $parentBean = BeanFactory::getBean('Leads', $bean->parent_id);
+        $bean->agent_lead_score_c = $parentBean->agent_lead_score_c;
+        $parentBean->save();
+    }
+}

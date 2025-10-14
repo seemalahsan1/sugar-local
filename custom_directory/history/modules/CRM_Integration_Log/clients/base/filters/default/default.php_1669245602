@@ -1,0 +1,33 @@
+<?php
+// created: 2020-01-21 14:34:31
+$viewdefs['CRM_Integration_Log']['base']['filter']['default'] = array (
+  'default_filter' => 'all_records',
+  'fields' => 
+  array (
+    'name' => 
+    array (
+    ),
+    'tag' => 
+    array (
+    ),
+    'assigned_user_name' => 
+    array (
+    ),
+    'error_type_c' => 
+    array (
+    ),
+    'resolved_c' => 
+    array (
+    ),
+    '$owner' => 
+    array (
+      'predefined_filter' => true,
+      'vname' => 'LBL_CURRENT_USER_FILTER',
+    ),
+    '$favorite' => 
+    array (
+      'predefined_filter' => true,
+      'vname' => 'LBL_FAVORITES_FILTER',
+    ),
+  ),
+);

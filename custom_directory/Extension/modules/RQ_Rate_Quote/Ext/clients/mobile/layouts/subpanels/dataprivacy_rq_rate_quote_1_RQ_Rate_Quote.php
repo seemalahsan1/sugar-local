@@ -1,0 +1,10 @@
+<?php
+// created: 2020-03-07 11:17:36
+$viewdefs['RQ_Rate_Quote']['mobile']['layout']['subpanels']['components'][] = array (
+  'layout' => 'subpanel',
+  'label' => 'LBL_DATAPRIVACY_RQ_RATE_QUOTE_1_FROM_DATAPRIVACY_TITLE',
+  'context' => 
+  array (
+    'link' => 'dataprivacy_rq_rate_quote_1',
+  ),
+);

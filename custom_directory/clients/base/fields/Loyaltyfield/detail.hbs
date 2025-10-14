@@ -1,0 +1,13 @@
+{{#if icon}}
+    <img src='custom/uploads/icons/{{icon}}' style='{{#if height}}height: {{height}}px;{{/if}}{{#if width}}width: {{width}}px;{{/if}} vertical-align: middle;'/>
+{{else}}
+    {{#if value}}
+            {{#eachOptions items}}
+                {{#eq this.key ../value}}
+                    <div class="ellipsis_inline" data-placement="bottom" title="{{value}}">
+                        {{value}}
+                    </div>
+                {{/eq}}
+            {{/eachOptions}}
+        {{/if}}
+{{/if}}

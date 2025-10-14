@@ -1,0 +1,31 @@
+<?php
+ // created: 2018-09-03 10:18:19
+
+$app_list_strings['extras_needed_list']=array (
+  'Aids and appliances' => 'Aids and appliances',
+  'Antenatal' => 'Antenatal and Post-Natal',
+  'Chiropractic' => 'Chiropractic',
+  'Class Physio' => 'Class Physio',
+  'Dietetics' => 'Dietetics',
+  'Exercise Physiology' => 'Exercise Physiology',
+  'Dental' => 'General dental',
+  'Group Physio' => 'Group Physio',
+  'Gym Membership' => 'Gym Membership',
+  'Hearing Aids' => 'Hearing Aids',
+  'Home Nursing' => 'Home Nursing',
+  'General and major dental' => 'Major dental',
+  'Major dental' => 'Major dental',
+  'Mental Health' => 'Mental Health',
+  'Naturopathy' => 'Naturopathy',
+  'Pharmaceuticals' => 'Non-PBS Pharmaceuticals',
+  'Optical' => 'Optical',
+  'Orthodontics' => 'Orthodontics',
+  'Physio' => 'Physio',
+  'Podiatry' => 'Podiatry',
+  'Occupational Therapy' => 'Occupational Therapy',
+  'Orthoptics' => 'Orthoptics',
+  'Osteopathy' => 'Osteopathy',
+  'Pilates' => 'Pilates',
+  'Remedial Massage' => 'Remedial Massage',
+  'Speech Therapy' => 'Speech Therapy',
+);

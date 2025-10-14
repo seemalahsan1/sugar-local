@@ -1,0 +1,33 @@
+<?php
+ // created: 2018-07-18 17:21:50
+
+$app_list_strings['hospital_setcode_list']=array (
+  '' => '',
+  'P' => 'Primary Hospital',
+  'I' => 'Intermediate Hospital',
+  'M' => 'Maximum Hospital',
+  'I5' => 'Intermediate $500 Excess',
+  'I1' => 'Intermediate $1000 Excess',
+  'M5' => 'Maximum $500 Excess',
+  'M1' => 'Maximum $1000 Excess',
+  'IG' => 'Intermediate Gap',
+  'I5G' => 'Intermediate $500 Excess Gap',
+  'I1G' => 'Intermediate $1000 Excess Gap',
+  'MG' => 'Maximum Gap',
+  'M5G' => 'Maximum $500 Excess Gap',
+  'M1G' => 'Maximum $1000 Excess Gap',
+  'Y' => 'Graduate Hospital',
+  'Y5' => 'Graduate $500 Excess',
+  'Y1' => 'Graduate $1000 Excess',
+  'YG' => 'Graduate Gap',
+  'Y5G' => 'Graduate $500 Excess Gap',
+  'Y1G' => 'Graduate $1000 Excess Gap',
+  'TC' => 'Top Cover',
+  'PC' => 'Prime Choice',
+  'PS2' => 'Prime Choice $250 Excess',
+  'PS5' => 'Prime Choice $500 Excess',
+  'PF5' => 'Prime Choice $500 Excess',
+  'PF1' => 'Prime Choice $1000 Excess',
+  'SS5' => 'Smart Starter',
+  'SC1' => 'Smart Starter',
+);

@@ -1,0 +1,32 @@
+<?php
+ // created: 2023-12-06 13:26:43
+
+$app_list_strings['description_1_list']=array (
+  '' => '',
+  'Leads from members who have used the LIST' => 'Leads from members who have used the "LIST"',
+  'Leads from members who have booked an online appointment' => 'Leads from members who have booked an online appointment',
+  'Leads from members who have used the Contact us link on the Avant website' => 'Leads from members who have used the "Contact us" link on the Avant website',
+  'Leads from Inbound call' => 'Leads from Inbound call',
+  'Leads where a member previously had an opportunity which has been closed and since reengaged with us' => 'Leads where a member previously had an opportunity which has been closed, and since re-engaged with us',
+  'Leads from Member Services' => 'Leads from Member Services',
+  'Leads from Inside Sales MI' => 'Leads from Inside Sales (MI)',
+  'Leads from Avant Financial Services' => 'Leads from Avant Financial Services',
+  'Leads from Practice Hub' => 'Leads from Practice Hub',
+  'Leads from Doctors Health Fund' => 'Leads from Doctors Health Fund',
+  'Leads from Guy BDM DHF' => 'Leads from Guy (BDM) - DHF',
+  'Leads from Sarah Bedford MI BDM' => 'Leads from Sarah Bedford MI BDM',
+  'Leads from Ngaire Burgess MI BDM' => 'Leads from Ngaire Burgess MI BDM',
+  'Leads from Michael Carbery MI BDM' => 'Leads from Michael Carbery MI BDM',
+  'Leads from Clare Cole MI BDM' => 'Leads from Clare Cole MI BDM',
+  'Leads from Julie Cowap MI BDM' => 'Leads from Julie Cowap MI BDM',
+  'Leads from Nev Donald MI BDM' => 'Leads from Nev Donald MI BDM',
+  'Leads from Greg Forrest MI BDM' => 'Leads from Greg Forrest MI BDM',
+  'Leads from Tim Hall MI BDM' => 'Leads from Tim Hall MI BDM',
+  'Leads from Adam Harris MI BDM' => 'Leads from Adam Harris MI BDM',
+  'Leads from Peter Lambert MI BDM' => 'Leads from Peter Lambert MI BDM',
+  'Leads from Michael Lardner MI BDM' => 'Leads from Michael Lardner MI BDM',
+  'Leads from Michelle McIntyre MI BDM' => 'Leads from Michelle McIntyre MI BDM',
+  'Leads from Emma Saint MI BDM' => 'Leads from Emma Saint MI BDM',
+  'Leads from Andrew Savannah MI BDM' => 'Leads from Andrew Savannah MI BDM',
+  'Leads from Nathan Brophy DFS Adviser' => 'Leads from Nathan Brophy DFS Adviser',
+);

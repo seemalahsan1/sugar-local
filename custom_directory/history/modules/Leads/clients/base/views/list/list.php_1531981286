@@ -1,0 +1,125 @@
+<?php
+$viewdefs['Leads'] = 
+array (
+  'base' => 
+  array (
+    'view' => 
+    array (
+      'list' => 
+      array (
+        'panels' => 
+        array (
+          0 => 
+          array (
+            'name' => 'panel_header',
+            'label' => 'LBL_PANEL_1',
+            'fields' => 
+            array (
+              0 => 
+              array (
+                'name' => 'full_name',
+                'type' => 'fullname',
+                'fields' => 
+                array (
+                  0 => 'salutation',
+                  1 => 'first_name',
+                  2 => 'last_name',
+                ),
+                'link' => true,
+                'label' => 'LBL_LIST_NAME',
+                'enabled' => true,
+                'default' => true,
+              ),
+              1 => 
+              array (
+                'name' => 'lead_priority_c',
+                'label' => 'LBL_LEAD_PRIORITY',
+                'enabled' => true,
+                'default' => true,
+              ),
+              2 => 
+              array (
+                'name' => 'mem_membership_leads_name',
+                'label' => 'LBL_MEM_MEMBERSHIP_LEADS_FROM_MEM_MEMBERSHIP_TITLE',
+                'enabled' => true,
+                'id' => 'MEM_MEMBERSHIP_LEADSMEM_MEMBERSHIP_IDA',
+                'link' => true,
+                'sortable' => false,
+                'default' => true,
+              ),
+              3 => 
+              array (
+                'name' => 'status',
+                'type' => 'status',
+                'label' => 'LBL_LIST_STATUS',
+                'enabled' => true,
+                'default' => true,
+              ),
+              4 => 
+              array (
+                'name' => 'frequency_c',
+                'label' => 'LBL_FREQUENCY',
+                'enabled' => true,
+                'default' => true,
+              ),
+              5 => 
+              array (
+                'name' => 'join_date_c',
+                'label' => 'LBL_JOIN_DATE',
+                'enabled' => true,
+                'default' => true,
+              ),
+              6 => 
+              array (
+                'name' => 'account_name',
+                'label' => 'LBL_LIST_ACCOUNT_NAME',
+                'enabled' => true,
+                'default' => true,
+                'related_fields' => 
+                array (
+                  0 => 'account_id',
+                  1 => 'converted',
+                ),
+              ),
+              7 => 
+              array (
+                'name' => 'effective_date_c',
+                'label' => 'LBL_EFFECTIVE_DATE',
+                'enabled' => true,
+                'default' => true,
+              ),
+              8 => 
+              array (
+                'name' => 'cover_status_c',
+                'label' => 'LBL_COVER_STATUS',
+                'enabled' => true,
+                'default' => true,
+              ),
+              9 => 
+              array (
+                'name' => 'email',
+                'label' => 'LBL_LIST_EMAIL_ADDRESS',
+                'enabled' => true,
+                'default' => true,
+              ),
+              10 => 
+              array (
+                'name' => 'phone_work',
+                'label' => 'LBL_LIST_PHONE',
+                'enabled' => true,
+                'default' => true,
+              ),
+              11 => 
+              array (
+                'name' => 'lead_source',
+                'label' => 'LBL_LEAD_SOURCE',
+                'enabled' => true,
+                'default' => false,
+              ),
+            ),
+          ),
+        ),
+      ),
+    ),
+  ),
+);

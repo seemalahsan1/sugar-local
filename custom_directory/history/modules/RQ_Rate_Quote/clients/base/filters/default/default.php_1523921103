@@ -1,0 +1,33 @@
+<?php
+// created: 2018-04-17 09:25:17
+$viewdefs['RQ_Rate_Quote']['base']['filter']['default'] = array (
+  'default_filter' => 'all_records',
+  'fields' => 
+  array (
+    'name' => 
+    array (
+    ),
+    'tag' => 
+    array (
+    ),
+    'limits_c' => 
+    array (
+    ),
+    'leads_rq_rate_quote_1_name' => 
+    array (
+    ),
+    'assigned_user_name' => 
+    array (
+    ),
+    '$owner' => 
+    array (
+      'predefined_filter' => true,
+      'vname' => 'LBL_CURRENT_USER_FILTER',
+    ),
+    '$favorite' => 
+    array (
+      'predefined_filter' => true,
+      'vname' => 'LBL_FAVORITES_FILTER',
+    ),
+  ),
+);

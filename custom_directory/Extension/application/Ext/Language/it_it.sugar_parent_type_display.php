@@ -1,0 +1,20 @@
+<?php
+ // created: 2018-07-23 11:49:33
+
+$app_list_strings['parent_type_display']=array (
+  'Accounts' => 'Azienda',
+  'Contacts' => 'Contatto',
+  'Tasks' => 'Compito',
+  'Opportunities' => 'Opportunità',
+  'Products' => 'Prodotto',
+  'Quotes' => 'Offerta',
+  'Bugs' => 'Bug',
+  'Cases' => 'Reclamo',
+  'Leads' => 'Lead',
+  'Project' => 'Progetto',
+  'ProjectTask' => 'Compiti di Progetto',
+  'Prospects' => 'Obiettivo',
+  'KBContents' => 'Knowledge Base',
+  'Sp_Sprints' => 'Sprints',
+  'RQ_Rate_Quote' => 'Quotes',
+);

@@ -1,0 +1,38 @@
+<?php
+/**
+ * SR-39795-DHF: Amendments to the "Recycle Dead Lead" Process Definition
+ */
+$dictionary['Lead']['fields']['marked_dead_by'] =  array(
+    'labelValue' => 'Marked Dead By',
+    'dependency' => '',
+    'required_formula' => '',
+    'readonly_formula' => '',
+    'required' => false,
+    'readonly' => true,
+    'source' => 'non-db',
+    'name' => 'marked_dead_by',
+    'vname' => 'LBL_MARKED_DEAD_BY',
+    'type' => 'relate',
+    'massupdate' => true,
+    'hidemassupdate' => false,
+    'no_default' => false,
+    'comments' => '',
+    'help' => '',
+    'importable' => 'true',
+    'duplicate_merge' => 'enabled',
+    'duplicate_merge_dom_value' => 1,
+    'audited' => false,
+    'reportable' => true,
+    'unified_search' => false,
+    'merge_filter' => 'disabled',
+    'pii' => false,
+    'calculated' => false,
+    'len' => 255,
+    'size' => '20',
+    'id_name' => 'marked_dead_by_id',
+    'ext2' => 'Users',
+    'module' => 'Users',
+    'rname' => 'name',
+    'quicksearch' => 'enabled',
+    'studio' => 'visible',
+);

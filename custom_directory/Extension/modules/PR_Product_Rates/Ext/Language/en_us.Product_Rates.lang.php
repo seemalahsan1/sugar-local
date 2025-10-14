@@ -1,0 +1,30 @@
+<?php
+// WARNING: The contents of this file are auto-generated.
+$mod_strings['LBL_EFFECTIVE_DATE'] = 'Effective Date';
+$mod_strings['LBL_PAYMENT_FREQUENCY'] = 'Payment Frequency';
+$mod_strings['LBL_REBATE_LEVEL'] = 'Rebate Level';
+$mod_strings['LBL_IS_DISCOUNT_INCLUDED'] = 'is Discount Included';
+$mod_strings['LBL_GROUP_CODE'] = 'Group Code';
+$mod_strings['LBL_PRODUCT_RATE_CODE'] = 'Product Rate Code';
+$mod_strings['LBL_GROSSAMOUNT'] = 'GrossAmount';
+$mod_strings['LBL_DISCOUNTAMOUNT'] = 'DiscountAmount';
+$mod_strings['LBL_LHCLOADINGAMOUNT'] = 'LhcLoadingAmount';
+$mod_strings['LBL_REBATEAMOUNT'] = 'RebateAmount';
+$mod_strings['LBL_SUBSIDYAMOUNT'] = 'SubsidyAmount';
+$mod_strings['LBL_NETAMOUNT'] = 'NetAmount';
+$mod_strings['LBL_FUND_TYPE'] = 'Fund Type';
+$mod_strings['LBL_HOS_GROSSAMOUNT'] = 'Hos GrossAmount';
+$mod_strings['LBL_HOS_DISCOUNTAMOUNT'] = 'Hos DiscountAmount';
+$mod_strings['LBL_HOS_LHCLOADINGAMOUNT'] = 'Hos LhcLoadingAmount';
+$mod_strings['LBL_HOS_REBATEAMOUNT'] = 'Hos RebateAmount';
+$mod_strings['LBL_HOS_SUBSIDYAMOUNT'] = 'hos SubsidyAmount';
+$mod_strings['LBL_HOS_NETAMOUNT'] = 'hos NetAmount';
+$mod_strings['LBL_ANC_GROSSAMOUNT'] = 'anc GrossAmount';
+$mod_strings['LBL_ANC_DISCOUNTAMOUNT'] = 'anc DiscountAmount';
+$mod_strings['LBL_ANC_LHCLOADINGAMOUNT'] = 'anc LhcLoadingAmount';
+$mod_strings['LBL_ANC_REBATEAMOUNT'] = 'anc RebateAmount';
+$mod_strings['LBL_ANC_SUBSIDYAMOUNT'] = 'anc SubsidyAmount';
+$mod_strings['LBL_ANC_NETAMOUNT'] = 'anc NetAmount';
+$mod_strings['LBL_RECORDVIEW_PANEL1'] = 'Hospital';
+$mod_strings['LBL_RECORDVIEW_PANEL2'] = 'Ancillary';
+$mod_strings['LBL_RECORDVIEW_PANEL3'] = 'Total';
